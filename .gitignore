@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Local Python/uFBT environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated editor metadata
+.vscode/compile_commands.json
+compile_commands.json
+
+# Build output
+build/
+dist/
+*.elf
+*.fap
+
+# Local uFBT state, if configured inside the project
+.ufbt/
+
+# User-supplied Amiibo keys must never be committed
+key_retail.bin
+**/key_retail.bin

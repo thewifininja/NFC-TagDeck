@@ -1,0 +1,15 @@
+App(
+    appid="tagdeck",
+    name="TagDeck",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="tagdeck_app",
+    requires=["gui", "storage", "dialogs", "notification"],
+    fap_libs=["mbedtls"],
+    stack_size=8 * 1024,
+    fap_category="NFC",
+    fap_version="0.5.0",
+    fap_icon="tagdeck.png",
+    fap_icon_assets="images",
+    fap_description="Cycle through and emulate a folder of NFC files",
+    fap_author="TagDeck contributors",
+)
